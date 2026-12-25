@@ -18,5 +18,4 @@ source C:/cognevance_StudentDatabaseAnalysis/sql/02_insert_data.sql
 source C:/cognevance_StudentDatabaseAnalysis/sql/03_queries.sql
 ```
 
-## Author
-Your Name
+
